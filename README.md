@@ -1,10 +1,13 @@
 # EDEN — Nature Reengineered
 > **Life begins with balance. Everything in nature is connected.**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-B9EF78?style=for-the-badge&logo=vercel&logoColor=07110C)](https://gen-ai-three-plum.vercel.app/)
 [![Awwwards Nominee](https://img.shields.io/badge/Awwwards-Site%20of%20the%20Day%20Style-52734D?style=for-the-badge)](https://awwwards.com)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-07110C?style=for-the-badge&logo=next.js)](https://nextjs.org)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL2-101C15?style=for-the-badge&logo=three.js)](https://threejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-B9EF78?style=for-the-badge&logo=typescript&logoColor=07110C)](https://typescriptlang.org)
+
+🌐 **Live Experience**: [https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/)
 
 An Awwwards-level interactive 3D digital art exhibition combined with a living miniature ecosystem suspended in space. 
 
@@ -140,6 +143,8 @@ All narrative growth stages are completely reversible on backward scroll, synchr
 ---
 
 ## ⚡ Getting Started
+
+Visit the live deployment at [https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/) or run locally:
 
 ### Prerequisites
 - Node.js `v18+` or `v20+` or `v22+`
