@@ -1,13 +1,30 @@
 # EDEN — Nature Reengineered
 > **Life begins with balance. Everything in nature is connected.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-B9EF78?style=for-the-badge&logo=vercel&logoColor=07110C)](https://gen-ai-three-plum.vercel.app/)
+[![Live on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)](https://gen-ai-three-plum.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-gen--ai--three--plum.vercel.app-B9EF78?style=for-the-badge&logo=google-chrome&logoColor=07110C)](https://gen-ai-three-plum.vercel.app/)
 [![Awwwards Nominee](https://img.shields.io/badge/Awwwards-Site%20of%20the%20Day%20Style-52734D?style=for-the-badge)](https://awwwards.com)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-07110C?style=for-the-badge&logo=next.js)](https://nextjs.org)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL2-101C15?style=for-the-badge&logo=three.js)](https://threejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-B9EF78?style=for-the-badge&logo=typescript&logoColor=07110C)](https://typescriptlang.org)
 
-🌐 **Live Experience**: [https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/)
+---
+
+### 🔗 Live Deployment (Vercel)
+👉 **[https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/)**
+
+Experience the live interactive 3D digital ecosystem exhibition online.
+
+---
+
+## 🌐 Deployment Overview
+
+| Resource | URL | Status |
+| :--- | :--- | :--- |
+| **Live Web App (Vercel)** | [https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/) | ![Production](https://img.shields.io/badge/Status-Live-brightgreen) |
+| **GitHub Repository** | [https://github.com/namangoyal176-10/GEN-AI-WEBSITE](https://github.com/namangoyal176-10/GEN-AI-WEBSITE) | ![Source](https://img.shields.io/badge/Branch-main-blue) |
+
+---
 
 An Awwwards-level interactive 3D digital art exhibition combined with a living miniature ecosystem suspended in space. 
 
