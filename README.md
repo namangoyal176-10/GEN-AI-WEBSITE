@@ -1,8 +1,8 @@
 # EDEN — Nature Reengineered
 > **Life begins with balance. Everything in nature is connected.**
 
-[![Live on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)](https://gen-ai-three-plum.vercel.app/)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-gen--ai--three--plum.vercel.app-B9EF78?style=for-the-badge&logo=google-chrome&logoColor=07110C)](https://gen-ai-three-plum.vercel.app/)
+[![Live on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)](https://gen-ai-website-delta.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-gen--ai--website--delta.vercel.app-B9EF78?style=for-the-badge&logo=google-chrome&logoColor=07110C)](https://gen-ai-website-delta.vercel.app/)
 [![Awwwards Nominee](https://img.shields.io/badge/Awwwards-Site%20of%20the%20Day%20Style-52734D?style=for-the-badge)](https://awwwards.com)
 [![Next.js](https://img.shields.io/badge/Next.js-14.2-07110C?style=for-the-badge&logo=next.js)](https://nextjs.org)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL2-101C15?style=for-the-badge&logo=three.js)](https://threejs.org)
@@ -11,7 +11,7 @@
 ---
 
 ### 🔗 Live Deployment (Vercel)
-👉 **[https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/)**
+👉 **[https://gen-ai-website-delta.vercel.app/](https://gen-ai-website-delta.vercel.app/)**
 
 Experience the live interactive 3D digital ecosystem exhibition online.
 
@@ -21,7 +21,7 @@ Experience the live interactive 3D digital ecosystem exhibition online.
 
 | Resource | URL | Status |
 | :--- | :--- | :--- |
-| **Live Web App (Vercel)** | [https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/) | ![Production](https://img.shields.io/badge/Status-Live-brightgreen) |
+| **Live Web App (Vercel)** | [https://gen-ai-website-delta.vercel.app/](https://gen-ai-website-delta.vercel.app/) | ![Production](https://img.shields.io/badge/Status-Live-brightgreen) |
 | **GitHub Repository** | [https://github.com/namangoyal176-10/GEN-AI-WEBSITE](https://github.com/namangoyal176-10/GEN-AI-WEBSITE) | ![Source](https://img.shields.io/badge/Branch-main-blue) |
 
 ---
@@ -161,7 +161,7 @@ All narrative growth stages are completely reversible on backward scroll, synchr
 
 ## ⚡ Getting Started
 
-Visit the live deployment at [https://gen-ai-three-plum.vercel.app/](https://gen-ai-three-plum.vercel.app/) or run locally:
+Visit the live deployment at [https://gen-ai-website-delta.vercel.app/](https://gen-ai-website-delta.vercel.app/) or run locally:
 
 ### Prerequisites
 - Node.js `v18+` or `v20+` or `v22+`
